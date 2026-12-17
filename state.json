@@ -1,9 +1,49 @@
 {
- "seen_selling": [],
+ "seen_selling": [
+  "00fc5460-9a19-4898-878a-bbe186d7a30c",
+  "058f6b85-da65-412a-9388-4cf91f36b726",
+  "192d27cb-1a5f-43c1-8ae8-22b22ec7af95",
+  "20d63c52-69c7-4c63-8910-fc04337c0da5",
+  "23582046-44f9-4b17-bc43-c0e5b20eb48f",
+  "244b19c5-f7af-4c17-b516-be0ffe0b4302",
+  "387cf093-014e-4386-a61d-6c6cad65ec94",
+  "3f724033-104a-483e-bd61-142afb40849d",
+  "4bdfde06-62aa-4566-959b-7d9a3c669c98",
+  "52fc2025-8800-4002-9f17-8922fb654594",
+  "54469707-dbcd-4f7e-9adc-830d44d0dc10",
+  "5c7c6949-ecf0-4c7d-b269-cf91719286d0",
+  "5ccf2492-de41-40ed-8f55-c9d1d2017f9e",
+  "63cff57b-dd27-4c54-b067-5ba970a01998",
+  "67c0b59b-abf7-465d-bb25-5aab27257685",
+  "6ec679ee-2b7e-46c8-b2c7-7639614399c3",
+  "776e1cf1-c7b7-46e8-b6fc-79698d541cd5",
+  "785c35d1-2bf5-4626-8747-a34e67429687",
+  "788b7f30-08bb-4bf1-8d04-8d0e1456f9ef",
+  "79eadd88-7a9d-4768-bbe7-81699dcfc9db",
+  "8939bc5f-e1cb-492a-90a2-f27d05e23d31",
+  "89b54ea1-7fa5-470f-aebe-5384edae473f",
+  "95b17ed5-e27a-428b-8491-bd8b25c1447f",
+  "9f5d5385-7342-406d-b995-8e24fb7c60f9",
+  "b609efde-fa35-4ab2-81ec-420ec713c426",
+  "c26107f4-c823-4156-8dd2-26a54233d64f",
+  "c26d7348-1b64-4ea3-bf79-cb7e3c990669",
+  "cca189a5-7ea4-41e3-b5a2-644f2b53efe4",
+  "db27cfcc-d346-463e-842e-988da5c59033",
+  "dbfe7fa1-b2e7-4704-be0e-7351fb4da2f5",
+  "dd8ec45d-de8f-4420-a290-a6edf14b62ca",
+  "e48a796c-e94c-4029-a96f-fa4661d8c2ad",
+  "f6af721b-9081-4aaf-a829-a35e01b04f51",
+  "f8c40edf-1e3c-41b5-990c-7f37cc35e5c7"
+ ],
  "seen_other": [],
  "movie_flag": [
   false,
   "coming-soon"
  ],
- "fail_warned": false
+ "fail_warned": false,
+ "repeat_left": 0,
+ "repeat_msg": [
+  "DOOMSDAY TICKETS ON SALE. BOOK NOW",
+  "Earliest show: 2026-12-18 10:40 | Sony Square, Mirpur | 3D, Tk 600 | 408 seats online | Selling\n\nNew:\n2026-12-18 10:40 | Sony Square, Mirpur | 3D, Tk 600 | 408 seats online | Selling\n2026-12-18 10:40 | Shimanto Shambhar, Dhanmondi 2 | 2D, Tk 550 | 263 seats online | Selling\n2026-12-18 10:50 | Bangladesh Military Museum, Bijoy Shoroni | 2D, Tk 500 | 183 seats online | Selling\n2026-12-18 10:55 | SKS Tower, Mohakhali | 3D, Tk 1600 | 38 seats online | Selling\n2026-12-18 11:00 | SKS Tower, Mohakhali | 3D, Tk 700 | 264 seats online | Selling\n2026-12-18 13:45 | Sony Square, Mirpur | 3D, Tk 600 | 408 seats online | Selling\n2026-12-18 13:45 | Bangladesh Military Museum, Bijoy Shoroni | 2D, Tk 500 | 183 seats online | Selling\n2026-12-18 13:45 | SKS Tower, Mohakhali | 2D, Tk 600 | 264 seats online | Selling\n2026-12-18 13:50 | Shimanto Shambhar, Dhanmondi 2 | 3D, Tk 700 | 253 seats online | Selling\n2026-12-18 16:45 | Bangladesh Military Museum, Bijoy Shoroni | 2D, Tk 500 | 183 seats online | Selling\n\nTap to open Star Cineplex."
+ ]
 }
